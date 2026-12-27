@@ -4,5 +4,5 @@
     "module": "ESNext", "skipLibCheck": true, "moduleResolution": "Bundler", "allowImportingTsExtensions": true,
     "resolveJsonModule": true, "isolatedModules": true, "noEmit": true, "jsx": "react-jsx", "strict": true
   },
-  "include": ["src"]
+  "include": ["App.tsx", "main.tsx", "World3D.tsx", "RoyalAI.tsx", "OwnerPanel.tsx", "royalAi.ts", "catalog.ts", "productStore.ts", "data.ts", "types.ts", "vite-env.d.ts"]
 }
